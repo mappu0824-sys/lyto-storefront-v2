@@ -1,6 +1,6 @@
 const STUDIO_WHATSAPP = "917907897436"; // Replace with your WhatsApp number (country code + number, no +)
 const BEYOND_10KM_FEE = 60;
-const localImage = fileName => `images/${encodeURIComponent(fileName)}`;
+const localImage = fileName => `lyto-storefront/images/${encodeURIComponent(fileName)}`;
 
 const products = [
   { id: 1, name: "Dagger Pendant Necklace", category: "Men", spec: "Silver-tone • Pendant", price: 179, tag: "NEW", image: localImage("WhatsApp Image 2026-10-24 at 10.09.14 PM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-10-24 at 10.09.16 PM (1).jpeg") },
