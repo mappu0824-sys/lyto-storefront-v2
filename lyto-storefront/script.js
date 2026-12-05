@@ -60,6 +60,7 @@ const products = [
 let activeFilter = "All";
 let searchTerm = "";
 let cart = [];
+let cartScrollY = 0;
 let orderCode = String(Math.floor(10000 + Math.random() * 90000));
 
 const mensGroup = document.getElementById("mensGroup");
@@ -244,14 +245,27 @@ function renderCart() {
   orderCodeBanner.style.display = isEmpty ? "none" : "flex";
 }
 function openCart() {
+  if (!cartDrawer.classList.contains("open")) {
+    cartScrollY = window.scrollY;
+    document.body.style.setProperty("--cart-scroll-y", `-${cartScrollY}px`);
+    document.documentElement.classList.add("cart-open");
+    document.body.classList.add("cart-open");
+  }
   cartDrawer.classList.add("open");
   overlay.classList.add("open");
   cartDrawer.setAttribute("aria-hidden", "false");
 }
 function closeCart() {
+  const wasOpen = cartDrawer.classList.contains("open");
   cartDrawer.classList.remove("open");
   overlay.classList.remove("open");
   cartDrawer.setAttribute("aria-hidden", "true");
+  if (wasOpen) {
+    document.documentElement.classList.remove("cart-open");
+    document.body.classList.remove("cart-open");
+    document.body.style.removeProperty("--cart-scroll-y");
+    window.scrollTo(0, cartScrollY);
+  }
 }
 
 document.getElementById("filterList").addEventListener("click", event => {

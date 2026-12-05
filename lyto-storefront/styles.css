@@ -636,6 +636,14 @@ h2 {
 }
 
 /* Bag Drawer & 5-Digit Order Code */
+html.cart-open { overflow: hidden; overscroll-behavior: none; }
+body.cart-open {
+  position: fixed;
+  top: var(--cart-scroll-y, 0);
+  left: 0;
+  right: 0;
+  overflow: hidden;
+}
 .overlay {
   position: fixed;
   inset: 0;
@@ -658,6 +666,7 @@ h2 {
   padding: 26px;
   background: var(--ash);
   overflow-y: auto;
+  overscroll-behavior: contain;
   transform: translateX(102%);
   transition: transform .35s cubic-bezier(.2,.7,.2,1);
 }
@@ -697,7 +706,7 @@ h2 {
   letter-spacing: .16em;
 }
 
-.cart-items { flex: 1; min-height: 0; overflow: auto; }
+.cart-items { flex: 0 0 auto; min-height: auto; overflow: visible; }
 .cart-row {
   display: grid;
   grid-template-columns: 74px 1fr auto;
