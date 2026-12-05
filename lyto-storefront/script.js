@@ -1,5 +1,4 @@
 const STUDIO_WHATSAPP = "917907897436"; // Replace with your WhatsApp number (country code + number, no +)
-const BEYOND_10KM_FEE = 60;
 const localImage = fileName => `lyto-storefront/images/${encodeURIComponent(fileName)}`;
 
 const products = [
@@ -29,22 +28,34 @@ const products = [
   { id: 23, name: "Heart Pendant & Chain", category: "Women", spec: "Clear heart", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (2).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (12).jpeg") },
   { id: 24, name: "Heart Pendant & Chain", category: "Women", spec: "Green heart", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (7).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (4).jpeg") },
   { id: 25, name: "Classy Hair Claw Clips", category: "Hair Accessories", spec: "Pastel set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (6).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (13).jpeg") },
-  { id: 26, name: "Swan Pendant & Chain", category: "Women", spec: "Gold-tone", price: null, tag: "", image: localImage("swan-pendant-product-photo.jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (14).jpeg") },
   { id: 27, name: "Floral Jewel Chain & Earrings", category: "Women", spec: "Gold-tone set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.42 PM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (16).jpeg") },
   { id: 28, name: "Flower Hair Claws", category: "Hair Accessories", spec: "Flower set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (42).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (18).jpeg") },
   { id: 29, name: "Classic Huggie Hoop Earrings", category: "Earrings", spec: "Silver-tone", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (47).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (3).jpeg") },
   { id: 30, name: "Classic Huggie Hoop Earrings", category: "Earrings", spec: "Gold-tone", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (45).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (22).jpeg") },
-  { id: 31, name: "Glassy Black Claw Clips", category: "Hair Accessories", spec: "Black set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (15).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (23).jpeg") },
   { id: 32, name: "Tulip Lariat Chain", category: "Women", spec: "Gold-tone • Pink and red accents", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (20).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (33).jpeg") },
   { id: 33, name: "Tulip Lariat Chain", category: "Women", spec: "Gold-tone • Tulip accents", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (26).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (34).jpeg") },
   { id: 34, name: "Tulip Lariat Chain", category: "Women", spec: "Gold-tone • Tulip accents", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (40).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (25).jpeg") },
   { id: 35, name: "Teardrop Pendant & Chain", category: "Women", spec: "Gold-tone • Pink stone", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (28).jpeg") },
   { id: 36, name: "Couples Heart Necklaces", category: "Women", spec: "Silver-tone pair", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (30).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (29).jpeg") },
   { id: 37, name: "Butterfly Pendant & Chain", category: "Women", spec: "Gold-tone", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (5).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (37).jpeg") },
-  { id: 38, name: "Classic Stud Earrings", category: "Earrings", spec: "Gold-tone • Floral design", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (24).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM.jpeg") },
-  { id: 39, name: "Classy Hair Claw Clips", category: "Hair Accessories", spec: "Black set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (48).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (32).jpeg") },
   { id: 40, name: "Matte Hair Claw Clips", category: "Hair Accessories", spec: "Pastel set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (17).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (39).jpeg") },
-  { id: 41, name: "Classic Stud Earrings", category: "Earrings", spec: "Gold-tone • Stud set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (49).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (38).jpeg") }
+  { id: 41, name: "Classic Stud Earrings", category: "Earrings", spec: "Gold-tone • Stud set", price: null, tag: "", image: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (49).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-11-20 at 3.19.44 PM (38).jpeg") },
+  { id: 42, name: "Thick Gold Snake Chains", category: "Men", spec: "Gold-tone • Thick snake chain", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM.jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM.jpeg") },
+  { id: 43, name: "Daisy Charm Bracelet", category: "Bracelets", spec: "Gold-tone • Daisy charms", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (3).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (1).jpeg") },
+  { id: 44, name: "Infinity Couple Bracelets", category: "Bracelets", spec: "Gold-tone and silver-tone • Couple set", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM (5).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (2).jpeg") },
+  { id: 45, name: "Silver Cross Necklace", category: "Men", spec: "Silver-tone • Cross pendant", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (6).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (3).jpeg") },
+  { id: 46, name: "Heart Charm Bracelet", category: "Bracelets", spec: "Gold-tone • Open-heart charm", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM (3).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (4).jpeg") },
+  { id: 47, name: "Tulip Bracelet", category: "Bracelets", spec: "Gold-tone • Tulip accents", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (7).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (5).jpeg") },
+  { id: 48, name: "Pookie Bow Bracelet", category: "Bracelets", spec: "Gold-tone • Bow charm", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM (2).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (6).jpeg") },
+  { id: 49, name: "Red Gem Snake Chain Necklace", category: "Women", spec: "Gold-tone • Red gemstone pendant", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (7).jpeg") },
+  { id: 50, name: "Infinity Knot Bracelet", category: "Bracelets", spec: "Gold-tone • Infinity knot", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (2).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (8).jpeg") },
+  { id: 51, name: "Thin Silver Snake Chain", category: "Men", spec: "Silver-tone • Thin snake chain", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.12 AM.jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (9).jpeg") },
+  { id: 52, name: "Gold Cross Necklace", category: "Men", spec: "Gold-tone • Cross pendant", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM.jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (10).jpeg") },
+  { id: 53, name: "Double-Strand Daisy Bracelet", category: "Bracelets", spec: "Gold-tone • Flower charms", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (11).jpeg") },
+  { id: 54, name: "Minimal Gold Chain", category: "Men", spec: "Gold-tone • Snake chain", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.13 AM (4).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (12).jpeg") },
+  { id: 55, name: "Thick Silver Snake Chain", category: "Men", spec: "Silver-tone • Thick snake chain", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.12 AM (2).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (13).jpeg") },
+  { id: 56, name: "Heart Chain Necklace", category: "Women", spec: "Gold-tone • Open-heart pendant", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.43.12 AM (1).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (14).jpeg") },
+  { id: 57, name: "Black Gem Necklace", category: "Men", spec: "Gold-tone • Black gemstone pendant", price: null, tag: "", image: localImage("WhatsApp Image 2026-12-05 at 11.42.37 AM (5).jpeg"), secondaryImage: localImage("WhatsApp Image 2026-12-05 at 11.47.53 AM (15).jpeg") }
 ];
 
 let activeFilter = "All";
@@ -70,7 +81,7 @@ const cartDrawer = document.getElementById("cartDrawer");
 const overlay = document.getElementById("overlay");
 const cartItems = document.getElementById("cartItems");
 const cartEmpty = document.getElementById("cartEmpty");
-const cartFooter = document.getElementById("cartFooter");
+const cartFooter = document.getElementById("checkoutForm");
 const orderCodeBanner = document.getElementById("orderCodeBanner");
 const toast = document.getElementById("toast");
 
@@ -198,9 +209,7 @@ function renderCart() {
     return sum + (product && product.price !== null ? product.price : 0) * item.quantity;
   }, 0);
 
-  const isBeyond = document.getElementById("deliveryDistance").value === "beyond";
-  const delivery = isBeyond && count > 0 ? BEYOND_10KM_FEE : 0;
-  const total = subtotal + delivery;
+  const total = subtotal;
 
   const subtotalText = hasOnRequest && subtotal > 0 ? `${money(subtotal)} + on request` : (hasOnRequest ? "On request" : money(subtotal));
   const totalText = hasOnRequest && total > 0 ? `${money(total)} + on request` : (hasOnRequest ? "On request" : money(total));
@@ -209,7 +218,6 @@ function renderCart() {
   document.getElementById("drawerCount").textContent = `(${count})`;
   document.getElementById("orderCodeDisplay").textContent = `#${orderCode}`;
   document.getElementById("cartSubtotal").textContent = subtotalText;
-  document.getElementById("cartDelivery").textContent = delivery === 0 ? "Free" : money(delivery);
   document.getElementById("cartTotal").textContent = totalText;
 
   cartItems.innerHTML = cart.map(item => {
@@ -256,7 +264,6 @@ document.getElementById("filterList").addEventListener("click", event => {
 });
 
 document.getElementById("sortSelect").addEventListener("change", renderProducts);
-document.getElementById("deliveryDistance").addEventListener("change", renderCart);
 
 document.getElementById("catalogue").addEventListener("click", event => {
   const imageToggle = event.target.closest("[data-image-toggle]");
@@ -344,11 +351,28 @@ if (cornerLogo && footer) {
   footerObserver.observe(footer);
 }
 
-document.getElementById("checkoutButton").addEventListener("click", () => {
+document.getElementById("checkoutForm").addEventListener("submit", event => {
+  event.preventDefault();
   if (cart.length === 0) return;
 
-  const isBeyond = document.getElementById("deliveryDistance").value === "beyond";
-  const customerArea = document.getElementById("customerArea").value.trim() || "Not provided";
+  const customerFields = {
+    name: document.getElementById("customerName"),
+    state: document.getElementById("customerState"),
+    city: document.getElementById("customerCity"),
+    address: document.getElementById("customerAddress"),
+    pincode: document.getElementById("customerPincode")
+  };
+  const missingField = Object.values(customerFields).find(field => !field.value.trim());
+  if (missingField) {
+    missingField.setCustomValidity("Please fill out this field.");
+    missingField.reportValidity();
+    return;
+  }
+  Object.values(customerFields).forEach(field => field.setCustomValidity(""));
+
+  const customer = Object.fromEntries(
+    Object.entries(customerFields).map(([key, field]) => [key, field.value.trim()])
+  );
   const hasOnRequest = cart.some(item => {
     const product = products.find(p => p.id === item.id);
     return product && product.price === null;
@@ -357,8 +381,7 @@ document.getElementById("checkoutButton").addEventListener("click", () => {
     const product = products.find(p => p.id === item.id);
     return sum + (product && product.price !== null ? product.price : 0) * item.quantity;
   }, 0);
-  const delivery = isBeyond ? BEYOND_10KM_FEE : 0;
-  const total = subtotal + delivery;
+  const total = subtotal;
 
   const formatRs = value => `${new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 }).format(value)} Rs`;
   const formatSpec = spec => spec.replace(/\s*[•·]\s*/g, " ").replace(/\s+/g, " ").trim();
@@ -380,12 +403,18 @@ document.getElementById("checkoutButton").addEventListener("click", () => {
     "",
     ...itemLines,
     `*Subtotal:* *${formatTotalAmount(subtotal)}*`,
-    `*Delivery:* ${isBeyond ? `_Beyond 10 km_ (*${formatRs(delivery)}*)` : "_Within 10 km_ (*FREE*)"}`,
     `*Total:* *${formatTotalAmount(total)}*`,
-    `*Customer / Area:* ${customerArea}`
+    `*Name:* ${customer.name}`,
+    `*State:* ${customer.state}`,
+    `*City:* ${customer.city}`,
+    `*Address:* ${customer.address}`,
+    `*Pincode:* ${customer.pincode}`
   ].join("\n");
 
   window.open(`https://wa.me/${STUDIO_WHATSAPP}?text=${encodeURIComponent(message)}`, "_blank");
+});
+document.querySelectorAll("#checkoutForm [required]").forEach(field => {
+  field.addEventListener("input", () => field.setCustomValidity(""));
 });
 document.getElementById("continueShopping").addEventListener("click", closeCart);
 

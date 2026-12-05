@@ -185,25 +185,33 @@
       <a href="#catalogue" id="continueShopping">Browse catalogue <svg class="button-arrow" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.25 8h9.5M8.75 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
 
-    <div class="cart-footer" id="cartFooter">
+    <form class="cart-footer" id="checkoutForm">
       <div class="drawer-field">
-        <label for="deliveryDistance">Delivery Distance</label>
-        <select id="deliveryDistance">
-          <option value="within">Within 10 km (Free)</option>
-          <option value="beyond">Beyond 10 km (+ Rs. 60)</option>
-        </select>
+        <label for="customerName">Name <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="customerName" name="name" autocomplete="name" required>
       </div>
       <div class="drawer-field">
-        <label for="customerArea">Name &amp; Area / Pincode</label>
-        <input type="text" id="customerArea" placeholder="Name, Area / Pincode">
+        <label for="customerState">State <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="customerState" name="state" autocomplete="address-level1" required>
+      </div>
+      <div class="drawer-field">
+        <label for="customerCity">City <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="customerCity" name="city" autocomplete="address-level2" required>
+      </div>
+      <div class="drawer-field">
+        <label for="customerAddress">Address <span class="required-mark" aria-hidden="true">*</span></label>
+        <textarea id="customerAddress" name="address" autocomplete="street-address" rows="2" required></textarea>
+      </div>
+      <div class="drawer-field">
+        <label for="customerPincode">Pincode <span class="required-mark" aria-hidden="true">*</span></label>
+        <input type="text" id="customerPincode" name="pincode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" title="Enter a 6-digit pincode" required>
       </div>
       <div class="subtotal-breakdown">
         <div class="subtotal-line"><span>Subtotal</span><span id="cartSubtotal">Rs. 0</span></div>
-        <div class="subtotal-line"><span>Delivery</span><span id="cartDelivery">Free</span></div>
         <div class="subtotal"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
       </div>
-      <button class="button button-primary checkout-button" id="checkoutButton">Confirm on WhatsApp <span>↗</span></button>
-    </div>
+      <button type="submit" class="button button-primary checkout-button" id="checkoutButton">Confirm on WhatsApp <svg class="button-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.25 8h9.5M8.75 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </form>
   </aside>
 
   <div class="toast" id="toast" role="status"></div>
